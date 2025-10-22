@@ -1,0 +1,7 @@
+name: DefaultToMortal
+version: '${project.version}'
+main: com.yourserver.defaulttomortal.DefaultToMortal
+api-version: '1.21'
+depend: [LuckPerms]
+author: SupaFloof Games, LLC
+description: Automatically changes players from default group to mortal group
