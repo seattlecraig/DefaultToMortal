@@ -1,6 +1,6 @@
 name: DefaultToMortal
 version: '${project.version}'
-main: com.yourserver.defaulttomortal.DefaultToMortal
+main: com.supafloof.defaulttomortal.DefaultToMortal
 api-version: '1.21'
 depend: [LuckPerms]
 author: SupaFloof Games, LLC

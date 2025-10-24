@@ -1,4 +1,4 @@
-package com.yourserver.defaulttomortal;
+package com.supafloof.defaulttomortal;
 
 import net.luckperms.api.LuckPerms;
 import net.luckperms.api.model.user.User;
